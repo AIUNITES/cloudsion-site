@@ -1,100 +1,100 @@
 ﻿{
-    "checked":  "2026-12-13T03:34:44",
-    "checkedFmt":  "Dec 13, 2026 3:34AM",
+    "checked":  "2026-12-14T00:34:55",
+    "checkedFmt":  "Dec 14, 2026 12:34AM",
     "totalSites":  22,
     "online":  22,
     "offline":  0,
     "uptimePercent":  100,
-    "avgResponseMs":  905,
+    "avgResponseMs":  791,
     "sites":  [
                   {
                       "domain":  "aiunites.com",
                       "status":  200,
-                      "responseMs":  750,
+                      "responseMs":  696,
                       "online":  true
                   },
                   {
                       "domain":  "aibyjob.com",
                       "status":  200,
-                      "responseMs":  658,
+                      "responseMs":  534,
                       "online":  true
                   },
                   {
                       "domain":  "aitsql.com",
                       "status":  200,
-                      "responseMs":  784,
+                      "responseMs":  772,
                       "online":  true
                   },
                   {
                       "domain":  "aiyhwh.com",
                       "status":  200,
-                      "responseMs":  515,
+                      "responseMs":  561,
                       "online":  true
                   },
                   {
                       "domain":  "aizines.com",
                       "status":  200,
-                      "responseMs":  1223,
+                      "responseMs":  1222,
                       "online":  true
                   },
                   {
                       "domain":  "bizstry.com",
                       "status":  200,
-                      "responseMs":  485,
+                      "responseMs":  707,
                       "online":  true
                   },
                   {
                       "domain":  "bodspas.com",
                       "status":  200,
-                      "responseMs":  688,
+                      "responseMs":  624,
                       "online":  true
                   },
                   {
                       "domain":  "cloudsion.com",
                       "status":  200,
-                      "responseMs":  835,
+                      "responseMs":  838,
                       "online":  true
                   },
                   {
                       "domain":  "cosmostheopera.com",
                       "status":  200,
-                      "responseMs":  851,
+                      "responseMs":  885,
                       "online":  true
                   },
                   {
                       "domain":  "erpise.com",
                       "status":  200,
-                      "responseMs":  899,
+                      "responseMs":  753,
                       "online":  true
                   },
                   {
                       "domain":  "erpize.com",
                       "status":  200,
-                      "responseMs":  740,
+                      "responseMs":  724,
                       "online":  true
                   },
                   {
                       "domain":  "furnishthings.com",
                       "status":  200,
-                      "responseMs":  2915,
+                      "responseMs":  435,
                       "online":  true
                   },
                   {
                       "domain":  "gameatica.com",
                       "status":  200,
-                      "responseMs":  1539,
+                      "responseMs":  1264,
                       "online":  true
                   },
                   {
                       "domain":  "inthisworld.com",
                       "status":  200,
-                      "responseMs":  659,
+                      "responseMs":  611,
                       "online":  true
                   },
                   {
                       "domain":  "redomy.com",
                       "status":  200,
-                      "responseMs":  841,
+                      "responseMs":  761,
                       "online":  true
                   },
                   {
@@ -106,37 +106,37 @@
                   {
                       "domain":  "videobate.com",
                       "status":  200,
-                      "responseMs":  687,
+                      "responseMs":  569,
                       "online":  true
                   },
                   {
                       "domain":  "voicestry.com",
                       "status":  200,
-                      "responseMs":  898,
+                      "responseMs":  1019,
                       "online":  true
                   },
                   {
                       "domain":  "agenthub.ai",
                       "status":  200,
-                      "responseMs":  1587,
+                      "responseMs":  2436,
                       "online":  true
                   },
                   {
                       "domain":  "aiagentshub.com",
                       "status":  200,
-                      "responseMs":  320,
+                      "responseMs":  338,
                       "online":  true
                   },
                   {
                       "domain":  "aiunites.github.io",
                       "status":  200,
-                      "responseMs":  268,
+                      "responseMs":  143,
                       "online":  true
                   },
                   {
                       "domain":  "bodwave.com",
                       "status":  200,
-                      "responseMs":  1315,
+                      "responseMs":  1067,
                       "online":  true
                   }
               ]
