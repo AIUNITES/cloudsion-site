@@ -478,49 +478,9 @@
         <button class="modal-close">×</button>
       </div>
       <div class="modal-body">
-        <div class="auth-tabs">
-          <button class="auth-tab active" data-tab="login">Log In</button>
-          <button class="auth-tab" data-tab="signup">Sign Up</button>
-        </div>
-        <form id="login-form" class="auth-form active">
-          <div class="form-group">
-            <label for="login-username">Username</label>
-            <input type="text" id="login-username" placeholder="Enter username" required>
-          </div>
-          <div class="form-group">
-            <label for="login-password">Password</label>
-            <input type="password" id="login-password" placeholder="Enter password" required>
-          </div>
-          <div class="form-error" id="login-error"></div>
-          <button type="submit" class="btn btn-primary btn-full">Log In</button>
-        </form>
-        <form id="signup-form" class="auth-form">
-          <div class="form-group">
-            <label for="signup-name">Display Name</label>
-            <input type="text" id="signup-name" placeholder="Your name" required>
-          </div>
-          <div class="form-group">
-            <label for="signup-username">Username</label>
-            <input type="text" id="signup-username" placeholder="Choose username" required>
-          </div>
-          <div class="form-group">
-            <label for="signup-email">Email (optional)</label>
-            <input type="email" id="signup-email" placeholder="your@email.com">
-          </div>
-          <div class="form-group">
-            <label for="signup-password">Password</label>
-            <input type="password" id="signup-password" placeholder="Min 6 characters" required>
-          </div>
-          <div class="form-group">
-            <label for="signup-confirm">Confirm Password</label>
-            <input type="password" id="signup-confirm" placeholder="Confirm password" required>
-          </div>
-          <div class="form-error" id="signup-error"></div>
-          <button type="submit" class="btn btn-primary btn-full">Create Account</button>
-        </form>
+        <div id="aiu-login"></div>
         <div class="auth-divider"><span>or</span></div>
         <button class="btn btn-secondary btn-full" id="demo-login-btn">👁️ Try Demo Account</button>
-        <p class="auth-hint">Demo: admin/admin123 or demo/demo123</p>
       </div>
     </div>
   </div>
@@ -743,7 +703,7 @@
   </div>
 
   <script src="js/config.js"></script>
-  <script src="js/password-utils.js"></script>
+  <script src="js/aiu-login.js"></script>
   <script src="js/storage.js"></script>
   <script src="js/auth.js"></script>
   <script src="js/github-deploy.js"></script>

@@ -20,7 +20,6 @@ const APP_CONFIG = {
   
   defaultAdmin: {
     username: 'admin',
-    password: 'admin123',
     displayName: 'Administrator',
     email: 'admin@cloudsion.io',
     isAdmin: true
@@ -28,7 +27,6 @@ const APP_CONFIG = {
   
   defaultDemo: {
     username: 'demo',
-    password: 'demo123',
     displayName: 'Demo User',
     email: 'demo@cloudsion.io',
     isAdmin: false
